@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547558426562",
+    "project_id": "commerce-frais-mobile",
+    "storage_bucket": "commerce-frais-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547558426562:android:0ff5055d82f6ad819b385b",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzS8-4wGZKGT0Gz_k_uss3-Zl7BjAp6mM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
